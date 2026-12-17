@@ -43,7 +43,6 @@ Built with React, Vite, and Supabase, and deployed on Vercel. I keep iterating o
 * **[UNNES Lost & Found](https://github.com/farhanbaihaqi20/lostandfound)**. A campus board where UNNES students report lost items and post found belongings, with a verification step before an item is handed back to its owner. Built as a team project and live at [unicelostandfound.biz.id](https://unicelostandfound.biz.id).
 * **[MindSpace](https://github.com/farhanbaihaqi20/mindspace)**. A wellbeing aware productivity platform for students, combining task planning, focus sessions, and daily check ins. Built with Next.js, TypeScript, and Supabase.
 * **[Prediksi Diabetes](https://github.com/farhanbaihaqi20/Prediksi-Diabetes)**. A decision tree model that predicts diabetes risk from patient data, built for a discrete mathematics course project in Python.
-* **[Personal Portfolio](https://github.com/farhanbaihaqi20/porto)**. My interactive portfolio site, built with React, Vite, and Framer Motion, with content driven by Markdown files.
 * **[Linear Algebra Final Project](https://github.com/farhanbaihaqi20/PROJECT-AKHIR-KELOMPOK-7)**. Group coursework solving linear algebra problems in Python, including face comparison with PCA.
 
 ## Tech stack
